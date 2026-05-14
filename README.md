@@ -1,6 +1,6 @@
 # sentry-cocoa
 
-Minimal SwiftPM binary mirror for the `Sentry` product used by PadelTick.
+Minimal SwiftPM binary mirror for the `Sentry` product.
 
 Upstream package:
 `https://github.com/getsentry/sentry-cocoa`
@@ -26,6 +26,6 @@ This writes `.swiftpm/configuration/mirrors.json` for a repo-local override.
 
 ## Scope
 
-This mirror currently exposes only the `Sentry` product because that is the
-product imported by PadelTick. Add and verify more upstream products before using
-this mirror as a full replacement for other apps.
+This mirror currently exposes only the `Sentry` product. Add and verify more
+upstream products before using this mirror as a full replacement for apps that
+need other Sentry package products.
